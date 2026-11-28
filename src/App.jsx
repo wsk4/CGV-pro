@@ -7,10 +7,12 @@ import {
 import MainLayout from "./layouts/MainLayout.jsx";
 import Home from "./pages/Home.jsx";
 
+const basename = import.meta.env.BASE_URL;
+
 // App configura el router y las rutas de alto nivel para la SPA.
 const App = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <MainLayout>
         <Routes>
           {/* Ruta raíz que renderiza el layout actual de una sola página (Home con secciones). */}
